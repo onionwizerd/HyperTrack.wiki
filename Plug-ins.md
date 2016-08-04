@@ -1,2 +1,5 @@
-HyperTrack has the ability, in certain parts of the program, to use plug-ins in the form of JARs.
-## Developing Plug-ins
+Plugins are extensions that can be added to HyperTrack to increase the functionality by providing a larger set a tools for users. 
+## Using Plugins
+To add tool plugins to HyperTrack copy the plugin JAR file to /plugins/tools. If the plugin has been developed correctly the program will auto detect it and add it to the Tools category inside the program, making it's functionality available to the user.
+
+## Developing Plugins
